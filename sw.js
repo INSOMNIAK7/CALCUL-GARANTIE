@@ -1,8 +1,8 @@
 /* Service worker — Calcul Marge & Garantie : fonctionnement hors connexion.
    La liste des fichiers et la version sont injectées par scripts/build.mjs. */
-const VERSION = '1.1.0-89069f8b75';
+const VERSION = '1.1.0-7c7f62170b';
 const CACHE = 'cmg-' + VERSION;
-const FICHIERS = ["./","./assets/chunk-CVWYIWWU.js","./assets/chunk-NVUCYYHI.js","./assets/chunk-O4XGJNAT.js","./assets/chunk-SQE76S5B.js","./assets/main-JYW4QBTZ.css","./assets/main-OYMJNJGP.js","./icons/apple-touch-icon.png","./icons/favicon-32.png","./icons/icon-192.png","./icons/icon-512.png","./icons/maskable-512.png","./index.html","./manifest.webmanifest"];
+const FICHIERS = ["./","./apple-touch-icon.png","./chunk-CVWYIWWU.js","./chunk-NVUCYYHI.js","./chunk-O4XGJNAT.js","./chunk-SQE76S5B.js","./favicon-32.png","./icon-192.png","./icon-512.png","./index.html","./main-BU2VXLYV.js","./main-JYW4QBTZ.css","./manifest.webmanifest","./maskable-512.png"];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FICHIERS)).then(() => self.skipWaiting()));
